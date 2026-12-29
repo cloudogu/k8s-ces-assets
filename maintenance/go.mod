@@ -1,6 +1,6 @@
 module github.com/cloudogu/maintenance-assets
 
-go 1.26.0
+go 1.27.5
 
 require (
 	github.com/bombsimon/logrusr/v2 v2.0.1
